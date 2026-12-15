@@ -56,7 +56,22 @@
   "publisher": {
     "@type": "Organization",
     "name": "openwashdata",
-    "url": "https://openwashdata.org"
+    "url": "https://openwashdata.org",
+    "parentOrganization": {
+      "@type": "Organization",
+      "name": "Global Health Engineering",
+      "url": "https://ghe.ethz.ch/",
+      "parentOrganization": {
+        "@type": "Organization",
+        "@id": "https://ror.org/03zqk4w67",
+        "name": "Institute of Design, Materials and Fabrication",
+        "parentOrganization": {
+          "@type": "Organization",
+          "@id": "https://ror.org/05a28rw58",
+          "name": "ETH Zurich"
+        }
+      }
+    }
   },
   "includedInDataCatalog": {
     "@type": "DataCatalog",
@@ -175,25 +190,25 @@
       "@type": "DataDownload",
       "name": "mwater.csv",
       "encodingFormat": "text/csv",
-      "contentUrl": "https://raw.githubusercontent.com/openwashdata/cbssuitabilityhaiti/main/inst/extdata/mwater.csv"
+      "contentUrl": "https://raw.githubusercontent.com/openwashdata/cbssuitabilityhaiti/v0.0.1/inst/extdata/mwater.csv"
     },
     {
       "@type": "DataDownload",
       "name": "mwater.xlsx",
       "encodingFormat": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
-      "contentUrl": "https://raw.githubusercontent.com/openwashdata/cbssuitabilityhaiti/main/inst/extdata/mwater.xlsx"
+      "contentUrl": "https://raw.githubusercontent.com/openwashdata/cbssuitabilityhaiti/v0.0.1/inst/extdata/mwater.xlsx"
     },
     {
       "@type": "DataDownload",
       "name": "okap.csv",
       "encodingFormat": "text/csv",
-      "contentUrl": "https://raw.githubusercontent.com/openwashdata/cbssuitabilityhaiti/main/inst/extdata/okap.csv"
+      "contentUrl": "https://raw.githubusercontent.com/openwashdata/cbssuitabilityhaiti/v0.0.1/inst/extdata/okap.csv"
     },
     {
       "@type": "DataDownload",
       "name": "okap.xlsx",
       "encodingFormat": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
-      "contentUrl": "https://raw.githubusercontent.com/openwashdata/cbssuitabilityhaiti/main/inst/extdata/okap.xlsx"
+      "contentUrl": "https://raw.githubusercontent.com/openwashdata/cbssuitabilityhaiti/v0.0.1/inst/extdata/okap.xlsx"
     }
   ]
 }
