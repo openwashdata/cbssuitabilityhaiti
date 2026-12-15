@@ -211,7 +211,7 @@ citation("cbssuitabilityhaiti")
 #>     url = {https://github.com/openwashdata/cbssuitabilityhaiti},
 #>     abstract = {This package contains data for a sanitation zoning assessment of Cap Haitien, Haiti, used for an analysis of the suitability of container-based sanitation (CBS). It combines two datasets: neighbourhood level zoning data from a 2022 sanitation zoning assessment, covering Cap Haitien and five other communes in Haiti, and the locations of 1849 water points in the Cap Haitien area from the mWater platform, added between 2015 and 2022.},
 #>     keywords = {open data,washdata,sanitation,sanitation zoning,container-based sanitation,water points,urban planning,Cap Haitien,Haiti,central-america,container-based-sanitation,haiti,open-data,open-datasets,r,suitability-analysis,wash},
-#>     version = {0.0.1},
+#>     version = {0.0.2},
 #>   }
 ```
 

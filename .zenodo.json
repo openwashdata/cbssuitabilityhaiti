@@ -22,7 +22,7 @@
   ],
   "license": "cc-by-4.0",
   "keywords": ["open data", "washdata", "sanitation", "sanitation zoning", "container-based sanitation", "water points", "urban planning", "Cap Haitien", "Haiti"],
-  "version": "0.0.1",
+  "version": "0.0.2",
   "communities": [
     {
       "identifier": "openwashdata"

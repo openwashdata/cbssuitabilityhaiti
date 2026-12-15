@@ -9,7 +9,7 @@ type: dataset
 license: CC-BY-4.0
 title: 'cbssuitabilityhaiti: Sanitation Zoning and Water Points, Cap Haitien, Haiti
   2015-2022'
-version: 0.0.1
+version: 0.0.2
 doi: 10.5281/zenodo.8361084
 abstract: 'This package contains data for a sanitation zoning assessment of Cap Haitien,
   Haiti, used for an analysis of the suitability of container-based sanitation (CBS).
@@ -36,7 +36,7 @@ authors:
   orcid: https://orcid.org/0000-0003-2196-5015
 repository-code: https://github.com/openwashdata/cbssuitabilityhaiti
 url: https://github.com/openwashdata/cbssuitabilityhaiti
-date-released: '2023-09-19'
+date-released: '2026-12-15'
 contact:
 - family-names: Schöbitz
   given-names: Lars
