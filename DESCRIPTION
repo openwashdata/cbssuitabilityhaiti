@@ -1,6 +1,6 @@
 Package: cbssuitabilityhaiti
 Title: Sanitation Zoning and Water Points, Cap Haitien, Haiti 2015-2022
-Version: 0.0.1
+Version: 0.0.2
 Authors@R: c(
     person("Sebastian Camilo", "Loos", , "seba.loos@hotmail.com", role = "aut",
            comment = c(ORCID = "0000-0002-8830-1734")),
@@ -27,7 +27,7 @@ Depends:
     R (>= 2.10)
 LazyData: true
 Language: en-GB
-Date: 2023-09-19
+Date: 2026-12-15
 Config/Needs/website: rmarkdown, tidyverse, here, sf, tmap, spData, janitor, devtools, brand.yml
 Suggests: 
     tmap
